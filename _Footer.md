@@ -3,3 +3,5 @@ CPU scheduling method for
 2) shortesjobfirst non preemptive and premptive
 3)priority preemptive
 4)round robin
+
+Oghenemano omogha
